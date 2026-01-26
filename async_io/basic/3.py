@@ -10,7 +10,9 @@ async def fetch_data(id, delay):
     print("Data fetched for id:", id)
     return {"data": "Sample data", "id": id}
 
+
 @calculate_time
+# Defining main coroutine which will run other coroutines
 async def main():
     # Sequential execution: Each await blocks until complete, preventing concurrency
     
