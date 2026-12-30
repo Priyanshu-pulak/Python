@@ -1,3 +1,17 @@
 __pycache__/
 .DS_Store
 .github/
+.ipynb_checkpoints/
+
+1.py
+2.py
+pydantic/
+pathlib/
+match/
+learn_sqlModel/
+lambda_function/
+kaggle/
+file_handling/
+basic/
+.vscode/
+async_io/
